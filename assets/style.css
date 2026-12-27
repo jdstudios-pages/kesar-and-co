@@ -373,3 +373,13 @@ body.menu-open .scrim{opacity:1;pointer-events:auto}
 .team-row--full .spec b{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);font-weight:400;margin-bottom:2px}
 .team-row--full .spec span{min-width:180px}
 @media (max-width:600px){.team-row--full .spec{grid-column:1/-1}.team-row--full .spec span{min-width:0}}
+
+/* ---------- phone header & hero ---------- */
+@media (max-width:640px){
+  .brand{font-size:1.02rem;white-space:nowrap}
+  .brand small{display:none}
+  .head-actions .btn--fill{display:none}
+  .hero-vertical{display:none}
+  .hero-top{padding-right:0}
+  .site-head{padding-block:13px}
+}
