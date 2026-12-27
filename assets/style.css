@@ -130,7 +130,7 @@ body.menu-open .scrim{opacity:1;pointer-events:auto}
     linear-gradient(100deg,rgba(16,11,10,.9) 0%,rgba(16,11,10,.78) 30%,rgba(16,11,10,.34) 58%,rgba(16,11,10,.06) 78%,rgba(16,11,10,.22) 100%),
     linear-gradient(180deg,rgba(16,11,10,.5) 0%,rgba(16,11,10,.05) 26%,rgba(16,11,10,.55) 74%,rgba(16,11,10,.92) 100%);
 }
-.hero-inner{position:relative;z-index:2;width:100%;padding-bottom:clamp(28px,4vw,54px);color:var(--paper)}
+.hero-inner{position:relative;z-index:2;width:min(1320px,100% - var(--pad)*2);margin-inline:auto;padding-bottom:clamp(28px,4vw,54px);color:var(--paper)}
 .hero-top{position:absolute;top:clamp(18px,3vw,34px);left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;color:rgba(250,247,242,.86)}
 .hero-top .kicker{color:rgba(250,247,242,.9)}
 .hero-vertical{
